@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa Coplanta 2.0 (prévia)</title>
+<style>body { margin: 0; overflow-x: hidden; }</style>
+</head>
+<body>
+<!-- Mapa Coplanta 2.0: a página mostra o relatório de computador ou o de celular conforme a largura da tela -->
+<div class="mapa-coplanta">
+  <iframe class="mapa-computador" title="Mapa Coplanta 2.0"
+    src="https://app.powerbi.com/view?r=eyJrIjoiMWJjMGU5YjEtYTQwMi00YWFmLTgzYzQtMzRkOTA5N2E0ZDZmIiwidCI6ImJjMzcyMWE2LTgwNjEtNGUxOS1hM2I0LTMxZTIwOTNlMjA5YSJ9"
+    loading="lazy" allowfullscreen></iframe>
+  <iframe class="mapa-celular" title="Mapa Coplanta 2.0 (celular)"
+    src="https://app.powerbi.com/view?r=eyJrIjoiYTI0MmVkZTYtZWU3Yi00ZTBlLWE1OGEtOTc4YTgzYmU5ODE0IiwidCI6ImJjMzcyMWE2LTgwNjEtNGUxOS1hM2I0LTMxZTIwOTNlMjA5YSJ9"
+    loading="lazy" allowfullscreen></iframe>
+</div>
+<style>
+  .mapa-coplanta { width: 100%; }
+  .mapa-coplanta iframe { display: block; width: 100%; border: 0; }
+  .mapa-coplanta .mapa-computador { height: 100vh; min-height: 600px; }
+  .mapa-coplanta .mapa-celular { display: none; height: 100vh; height: 100dvh; }
+  @media (max-width: 820px), (max-height: 500px) and (pointer: coarse) {
+    .mapa-coplanta .mapa-computador { display: none; }
+    .mapa-coplanta .mapa-celular { display: block; }
+  }
+</style>
+</body>
+</html>
